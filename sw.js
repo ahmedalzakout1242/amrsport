@@ -1,4 +1,4 @@
-const CACHE_NAME = 'amr-sport-auto-v7';
+const CACHE_NAME = 'amr-sport-auto-v8';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
   e.waitUntil(
