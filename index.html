@@ -54,5 +54,19 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script src="flutter_bootstrap.js" async></script>
-<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js");}</script></body>
+<script>
+if("serviceWorker" in navigator){
+  navigator.serviceWorker.register("sw.js?v=" + Date.now()).then(reg => {
+    reg.update();
+    reg.onupdatefound = () => {
+      const nw = reg.installing;
+      nw.onstatechange = () => {
+        if (nw.state === "installed" && navigator.serviceWorker.controller) {
+          window.location.reload();
+        }
+      };
+    };
+  });
+}
+</script></body>
 </html>
