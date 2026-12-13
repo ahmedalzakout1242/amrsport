@@ -28083,7 +28083,7 @@ $iLl:1}
 A.atd.prototype={
 $1(a){var s=A.d_().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/243fd893673d44defeb76ee3f6d310a5f386b419/":s)+a},
+return(s==null?"canvaskit/":s)+a},
 $S:115}
 A.IM.prototype={
 l(){if(this.b)return
